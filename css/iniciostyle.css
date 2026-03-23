@@ -1,0 +1,75 @@
+/* configuracion general*/
+body{
+    padding: 50px;
+    background-color:rgb(230, 216, 194) !important;
+    height: 50px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px;
+
+}
+
+nav{
+    width: 100%;
+
+    background-color: rgb(202, 160, 160);
+    display: inline-block;  
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+image{
+    width:150px;
+    height: 150px;
+}
+.carousel-item img {
+    height: 900px; /* Ajusta este valor */
+    object-fit: cover; /* Mantiene la proporción sin deformar */
+    background-color: beige;
+    
+}
+/**footer**/
+.footer{
+    background-color: var(--color secundario);
+}
+.footer_content{
+    color:white;
+    padding: 80px 0;
+    width: min(90%, 1200px);
+    overflow: hidden;
+    margin: 0 auto;
+}
+.footer_links{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+}
+.footer_link{
+    color: white;
+    text-decoration: none;
+}
+.footer_contact{
+    max-width: 250px;
+    display: grid;
+    gap: 1.3rem;
+    text-align: center;
+
+}
+.footer_copy{
+    justify-self: center;
+    background-color: var(--color--primario--);
+    color:var(--color--secundario);
+    font-weight: 500;
+    padding:4px;
+    border-radius: 6px;
+}
+
+
+
+
+
+
+
